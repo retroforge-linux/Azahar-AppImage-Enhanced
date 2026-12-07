@@ -21,6 +21,10 @@ Improved AppImage of Azahar **independent of the host libc** which makes able to
 
 ---
 
+> **RetroForge build.** A clone of [pkgforge-dev/Azahar-AppImage-Enhanced](https://github.com/pkgforge-dev/Azahar-AppImage-Enhanced) for [RetroForge](https://github.com/retroforge-linux/os-build). It differs in two ways only: the **OpenGL renderer is compiled in** (Azahar leaves it out on Linux aarch64 by default; this build passes `-DENABLE_OPENGL=ON`), and only the **aarch64** AppImage is built. The download badges and links below are pkgforge-dev's.
+
+---
+
 Upstream Azahar refuses to follow the bare minimum suggested by the appimage spec of targetting the oldest still suppot ubuntu LTS release, which at the time of writting this is Ubuntu 20.04.
 
 * https://github.com/azahar-emu/azahar/issues/127#issuecomment-2292289736

@@ -100,6 +100,7 @@ cd ./build
 
 # Azahar only builds against FFmpeg 7.x, Arch ships 9.x
 # CMake 4.5 import std scanning breaks with GCC 16 headers on aarch64
+# Azahar turns the OpenGL renderer off by default on Linux aarch64 (CMakeLists.txt): turn it back on
 cmake ../ \
 	-G Ninja                             \
 	-DCMAKE_CXX_COMPILER=clang++         \
@@ -114,6 +115,7 @@ cmake ../ \
 	-DENABLE_ROOM_STANDALONE=OFF         \
 	-DUSE_SYSTEM_GLSLANG=ON              \
 	-DENABLE_FFMPEG=OFF                  \
+	-DENABLE_OPENGL=ON                   \
 	-DCMAKE_CXX_SCAN_FOR_MODULES=OFF     \
 	-DCITRA_USE_PRECOMPILED_HEADERS=OFF  \
 	-DCMAKE_C_COMPILER_LAUNCHER=ccache   \
